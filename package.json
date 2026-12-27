@@ -1,0 +1,38 @@
+{
+  "name": "odin-homepage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "webpack serve --open --config webpack.dev.js",
+    "build": "webpack --config webpack.prod.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StarryKnightHoo/odin-homepage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/StarryKnightHoo/odin-homepage/issues"
+  },
+  "homepage": "https://github.com/StarryKnightHoo/odin-homepage#readme",
+  "devDependencies": {
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "@eslint/js": "^10.0.1",
+    "babel-jest": "^30.5.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "jest": "^30.5.2",
+    "prettier": "3.10.3",
+    "webpack": "^5.114.3",
+    "webpack-cli": "^7.3.4",
+    "webpack-dev-server": "^6.4.1",
+    "webpack-merge": "^6.0.1"
+  }
+}
