@@ -85,3 +85,8 @@ h6 {
     font-family: roboto;
     src: url(./fonts/Roboto-VariableFont_wdth,wght.ttf);
 }
+
+/* Header styling */
+header {
+    background-image: url("./images/SL-030722-49030-30.jpg");
+}
