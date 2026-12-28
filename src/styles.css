@@ -24,6 +24,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+body > * {
+    padding: 5rem;
+}
+
 /* 6. Improve media defaults */
 img,
 picture,
@@ -32,6 +36,7 @@ canvas,
 svg {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 /* 7. Inherit fonts for form controls */
@@ -89,4 +94,26 @@ h6 {
 /* Header styling */
 header {
     background-image: url("./images/SL-030722-49030-30.jpg");
+}
+.portrait-header-container > img {
+    width: 30vw;
+}
+
+
+/* Media queries */
+@media (max-width: 800px) {
+    .portrait-header-container > img {
+        width: 40vw;
+    }
+    body > * {
+        padding: 2.5rem;
+    }
+}
+@media (max-width: 400px) {
+    .portrait-header-container > img {
+        width: 80vw;
+    }
+    body > * {
+        padding: 1rem;
+    }
 }
