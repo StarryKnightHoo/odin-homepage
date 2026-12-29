@@ -111,6 +111,7 @@ header {
     position: relative;
 }
 h2 {
+    color: black;
     font-family: playfair;
     font-size: clamp(1.625rem, 1.4rem + 0.7vw, 2rem);
 }
@@ -119,6 +120,7 @@ h2 {
     padding: 1rem;
     padding-top: 2rem;
     height: min-content;
+    color: #565656;
     font-family: roboto;
     font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
     box-shadow: 
@@ -176,5 +178,19 @@ h1 {
     }
     header {
         flex-direction: column;
+        padding-top: 10vw;
+    }
+    .info-card {
+        background-color: transparent;
+        box-shadow: none;
+    }
+    h2 {
+        text-align: center;
+    }
+    .info-card > ul {
+        justify-content: center;
+    }
+    .info-card > ul > li > button {
+        background-color: #ffe4d9;
     }
 }
