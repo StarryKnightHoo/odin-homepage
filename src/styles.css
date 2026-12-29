@@ -204,7 +204,7 @@ h3 {
 .grid-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
-    gap: 1rem;
+    gap: 2rem;
 }
 .project p {
     font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
