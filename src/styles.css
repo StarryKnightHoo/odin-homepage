@@ -244,8 +244,9 @@ h3 {
     }
     .portrait-header-container > img {
         float: left;
-        margin-right: 1rem;
+        margin-right: -0.5rem;
         position: relative;
+        right: 10%;
     }
     h1 {
         top: 0%;
@@ -254,7 +255,7 @@ h3 {
     }
     .info-card {
         margin-top: 5rem;
-        margin-left: 3rem;
+        margin-left: 0rem;
     }
     body > * {
         padding: 2.5rem;
@@ -269,6 +270,7 @@ h3 {
     }
     .portrait-header-container > img {
         aspect-ratio: 5 / 8;
+        right: 0%;
     }
     body > * {
         padding: 1rem;
