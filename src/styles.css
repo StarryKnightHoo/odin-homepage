@@ -36,7 +36,6 @@ canvas,
 svg {
   display: block;
   max-width: 100%;
-  height: auto;
 }
 
 /* 7. Inherit fonts for form controls */
@@ -94,15 +93,71 @@ h6 {
 /* Header styling */
 header {
     background-image: url("./images/SL-030722-49030-30.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .portrait-header-container > img {
-    width: 30vw;
+    width: 100%;
+    aspect-ratio: 11 / 12;
+    object-fit: cover;
 }
 
+.portrait-header-container {
+    width: 30vw;
+    flex-shrink: 0;
+    position: relative;
+}
+h2 {
+    font-family: playfair;
+    font-size: clamp(1.625rem, 1.4rem + 0.7vw, 2rem);
+}
+.info-card {
+    background-color: white;
+    padding: 1rem;
+    padding-top: 2rem;
+    height: min-content;
+    font-family: roboto;
+    font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+    box-shadow: 
+        5px 5px 3px rgba(0, 0, 0, 0.08),
+        0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.info-card > ul {
+    padding: 0;
+    margin-left: auto;
+    display: flex;
+    justify-content: flex-end;
+}
+.info-card > ul > li > button{
+    border-style: none;
+    background-color: white;
+}
+.info-card button img {
+    font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+    width: 1.5em;
+    height: auto;
+}
+.info-card > ul {
+    display: flex;
+    list-style: none;
+}
+h1 {
+    position: absolute;
+    bottom: 0%;
+    left: 0%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-family: playfair;
+    font-size: clamp(2.25rem, 1.6rem + 2vw, 3.5rem);
+}
 
 /* Media queries */
 @media (max-width: 800px) {
-    .portrait-header-container > img {
+    .portrait-header-container {
         width: 40vw;
     }
     body > * {
@@ -110,10 +165,16 @@ header {
     }
 }
 @media (max-width: 400px) {
-    .portrait-header-container > img {
+    .portrait-header-container {
         width: 80vw;
+    }
+    .portrait-header-container > img {
+        aspect-ratio: 5 / 8;
     }
     body > * {
         padding: 1rem;
+    }
+    header {
+        flex-direction: column;
     }
 }
