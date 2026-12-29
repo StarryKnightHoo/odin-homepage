@@ -8,9 +8,9 @@
   </head>
   <body>
     <header>
-        <section class="portrait-header-container">
+        <div class="portrait-header-container">
             <img 
-            alt="Hugh Mungus"
+            alt="Hugh Mungus holding a tablet in an office"
             src="./images/pexels-shkrabaanthony-7163441x1200.jpg"
             srcset="
             ./images/pexels-shkrabaanthony-7163441x1200.jpg 1200w, 
@@ -18,14 +18,14 @@
             ./images/pexels-shkrabaanthony-7163441x1200x400.jpg 400w"
             sizes="(max-width: 400px) 80vw, (max-width: 800px) 40vw, 30vw">
             <h1 style="text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);">Hugh Mungus</h1>
-        </section>
-        <section class="info-card">
-            <h2>About Me</h2>
+        </div>
+        <section aria-labelledby="about-heading" class="info-card">
+            <h2 id="about-heading">About Me</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus reiciendis similique explicabo quas fugit ea minus ab, sequi rem omnis molestias, atque in eligendi libero tempora minima esse ipsum excepturi.Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus reiciendis similique explicabo quas fugit ea minus ab, sequi rem omnis molestias, atque in eligendi libero tempora minima esse ipsum excepturi.Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus reiciendis similique explicabo quas fugit ea minus ab, sequi rem omnis molestias, atque in eligendi libero tempora minima esse ipsum excepturi.Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus reiciendis similique explicabo quas fugit ea minus ab, sequi rem omnis molestias, atque in eligendi libero tempora minima esse ipsum excepturi.</p>
-            <ul>
-                <li><button><img src="./images/github-original.svg" alt="github"></button></li>
-                <li><button><img src="./images/linkedin-plain.svg" alt="linkdin"></button></li>
-                <li><button><img src="./images/twitter-original.svg" alt="twitter"></button></li>
+            <ul aria-label="social links">
+                <li><button aria-label="github"><img src="./images/github-original.svg" alt=""></button></li>
+                <li><button aria-label="linkdin"><img src="./images/linkedin-plain.svg" alt=""></button></li>
+                <li><button aria-label="twitter"><img src="./images/twitter-original.svg" alt=""></button></li>
             </ul>
         </section>
     </header>
