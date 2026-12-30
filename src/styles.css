@@ -234,6 +234,11 @@ h3 {
     height: auto;
 }
 
+/* Footer styling */ 
+footer {
+    background-color: #ffbcac;
+}
+
 /* Media queries */
 @media (max-width: 800px) {
     .portrait-header-container {
