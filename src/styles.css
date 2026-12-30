@@ -246,7 +246,7 @@ footer {
 footer > section {
     font-family: roboto;
     color: white;
-    font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
+    font-size: clamp(0.75rem, 0.8rem + 0.1vw, 1.125rem);
 }
 footer img {
     width: 2em;
@@ -308,6 +308,20 @@ footer > section > * {
     main {
         margin-top: -2rem;
     }
+    footer {
+        padding: 2rem;
+    }
+    #footer-image {
+        aspect-ratio: 5 / 7;
+    }
+    .grid-container {
+        padding-bottom: 5rem;
+    }
+}
+@media (max-width: 540px) {
+    footer div img {
+        display: none;
+    }
 }
 @media (max-width: 400px) {
     .portrait-header-container {
@@ -347,5 +361,22 @@ footer > section > * {
     }
     main {
         margin-top: 0;
+    }
+    footer {
+        flex-direction: column;
+        padding: 0;
+    }
+    footer section {
+        padding: 1rem;
+    }
+    #footer-image {
+        aspect-ratio: 2 / 3;
+        width: 100vw;
+    }
+    footer ul {
+        justify-content: center;
+    }
+    .grid-container {
+        padding-bottom: 5rem;
     }
 }
